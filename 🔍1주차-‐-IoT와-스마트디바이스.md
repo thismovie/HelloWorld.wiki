@@ -10,7 +10,6 @@
 
 ***
 
-
 ## 🌐IoT(Internet of Things)
 
 ### 정의
